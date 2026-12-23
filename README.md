@@ -29,7 +29,7 @@ Projetos reais, construídos para resolver problema de operação de campo e ges
 | Projeto | Problema | Solução | Stack |
 |---|---|---|---|
 | **GeoLocGSH** | Equipes de campo perdiam tempo procurando endereço e coordenadas de imóveis | Web app em produção: busca por código do imóvel e por endereço, com sugestões e coordenadas no mapa | Apps Script · JavaScript · HTML/CSS · clasp |
-| **Renomeação de fotos por OCR** | Fotos de vistoria chegavam com nome genérico e eram renomeadas na mão, uma a uma | Script que lê o código carimbado na foto (OpenCV + Tesseract), renomeia em lote, manda leitura incerta para revisão e gera log | Python · OpenCV · Tesseract OCR |
+| [**Renomeação de fotos por OCR**](https://github.com/Marcello-Henrique/Renomear-fotos-ocr) | Fotos de vistoria chegavam com nome genérico e eram renomeadas na mão, uma a uma | Script que lê o código carimbado na foto (OpenCV + Tesseract), renomeia em lote, manda leitura incerta para revisão e gera log | Python · OpenCV · Tesseract OCR |
 | **Parser de e-mails e relatórios** | E-mails operacionais e anexos em imagem precisavam ser lidos, classificados e consolidados manualmente | Automação que classifica e-mails, extrai texto de imagens via OCR e consolida tudo em planilha estruturada com auditoria | Python · OCR · Excel |
 | **Coleta automatizada em sistema interno** | Consultas repetitivas em sistema web consumiam horas da rotina administrativa | Robô com Selenium que navega, captura ocorrências e organiza os dados para análise | Python · Selenium |
 | **Dashboards operacionais** | Acompanhar produção diária de ordens de serviço e leituras era feito em planilhas soltas | Dashboards offline em HTML com indicadores de produção por equipe e fechamento diário | HTML · CSS · JavaScript · Excel |
